@@ -6,3 +6,5 @@
 - [開発環境のセットアップ](https://github.com/ymt117/100kinSAT/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
 ### CanSatをはじめよう
+
+ - [基板の動作確認](https://github.com/ymt117/100kinSAT/wiki/%E5%9F%BA%E6%9D%BF%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
