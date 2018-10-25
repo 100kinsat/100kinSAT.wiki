@@ -8,3 +8,4 @@
 ### CanSatをはじめよう
 
  - [基板の動作確認](https://github.com/ymt117/100kinSAT/wiki/%E5%9F%BA%E6%9D%BF%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
+ - [モータを動かそう](https://github.com/ymt117/100kinSAT/wiki/%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%92%E5%8B%95%E3%81%8B%E3%81%9D%E3%81%86)
