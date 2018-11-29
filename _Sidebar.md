@@ -10,6 +10,7 @@
  - [基板の動作確認](https://github.com/ymt117/100kinSAT/wiki/%E5%9F%BA%E6%9D%BF%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
  - [モータを動かそう](https://github.com/ymt117/100kinSAT/wiki/%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%92%E5%8B%95%E3%81%8B%E3%81%9D%E3%81%86)
  - [GPSセンサの値を所得しよう](https://github.com/ymt117/100kinSAT/wiki/GPS%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%AE%E5%80%A4%E3%82%92%E6%89%80%E5%BE%97%E3%81%97%E3%82%88%E3%81%86)
+ - [パラシュートの作り方](https://github.com/ymt117/100kinSAT/wiki/%E3%83%91%E3%83%A9%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
 
 ### トラブルシューティング
 
