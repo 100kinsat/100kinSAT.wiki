@@ -2,9 +2,15 @@
 
 100kinSATは，衛星モデルの開発を学ぶCanSat競技の初心者向け開発キットです．
 
+「100円ショップで手に入るような安価な部品でつくれるCanSat」をコンセプトに100kinSATと名付けています．
+
 <div align="center">
 <img src="https://github.com/ymt117/100kinSAT/blob/master/image/100kinSAT_ver3.2_1.JPG" alt="img" width="50%">
 </div>
+
+### CanSat（カンサット）とは
+
+CanSatは空き缶サイズの小型模擬人工衛星を指します．缶（Can，カン）と衛星（Satellite，サテライト）を組み合わせた造語になります．CanSat競技では，この小型模擬人工衛星を使って惑星探査を模した競技を行います．
 
 ### 100kinSATで学べること
 
