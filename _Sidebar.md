@@ -2,7 +2,7 @@
 
 ### CanSatをはじめる前に
 - [基板の入手方法](https://github.com/ymt117/100kinSAT/wiki/%E5%9F%BA%E6%9D%BF%E3%81%AE%E5%85%A5%E6%89%8B%E6%96%B9%E6%B3%95)
-- [部品の入手方法](https://github.com/ymt117/100kinSAT/wiki/%E9%9B%BB%E5%AD%90%E9%83%A8%E5%93%81%E3%81%AE%E5%85%A5%E6%89%8B%E6%96%B9%E6%B3%95)
+- [部品の入手方法](https://github.com/ymt117/100kinSAT/wiki/%E9%83%A8%E5%93%81%E3%81%AE%E5%85%A5%E6%89%8B%E6%96%B9%E6%B3%95)
 - [開発環境のセットアップ](https://github.com/ymt117/100kinSAT/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
  - [基板のはんだ付け](https://github.com/ymt117/100kinSAT/wiki/%E5%9F%BA%E6%9D%BF%E3%81%AE%E3%81%AF%E3%82%93%E3%81%A0%E4%BB%98%E3%81%91)
 
