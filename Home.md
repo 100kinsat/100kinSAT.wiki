@@ -17,9 +17,10 @@
 
 <div align="center">
 <img src="https://github.com/ymt117/100kinSAT/blob/master/image/100kinSAT_ver3.4.JPG" alt="img" width="50%">
+← 100kinSAT ver3.4
 </div>
 
-写真は「100kinSAT ver3.4」
+
 
 ### 100kinSATで学べること
 
