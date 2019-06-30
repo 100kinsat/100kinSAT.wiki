@@ -12,6 +12,7 @@
 
 <div align="left">
 <img src="http://akizukidenshi.com/img/goods/C/K-09991.jpg" alt="img" width="30%">
+←GPSセンサ
 </div>
 
 ### GPSセンサとマイコンの接続
